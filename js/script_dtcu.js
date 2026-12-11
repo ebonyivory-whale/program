@@ -18,13 +18,13 @@ const ottLinkMap = {
 		'TVING': 'https://www.tving.com/contents/P001490952',
 		'YOUTUBE': 'https://youtube.com/playlist?list=PLI0zAiPmVRvwbBGDE5_rcMVvJIVX-Ymgn'
 	},
-	'대탈출: 더 스토리': {
+	'대탈출 더 스토리': {
 		'TVING': 'https://www.tving.com/contents/P001772883',
 		'YOUTUBE': 'https://youtube.com/playlist?list=PLGmQK4hT0kOYD7KPWiXj9Sk3BruSzYp5N'
 	},
-	'대탈출: 도시괴담': {
+	'대탈출 도시괴담': {
 		'TVING': 'https://www.tving.com/contents/P001793986',
-		'YOUTUBE': 'https://youtube.com/playlist?list=PLdJ6EMPXOKjE&si=tysWh17LSbXQJ3E7'
+		'YOUTUBE': 'https://youtube.com/playlist?list=PLdJ6EMPXOKjE&si=sGrscjI1SGUmG8UW'
 	},
 	'여고추리반 시즌 1': {
 		'TVING': 'https://www.tving.com/contents/P001433241',

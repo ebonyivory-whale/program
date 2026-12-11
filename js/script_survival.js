@@ -9,6 +9,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000106439",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "홍진호", result: "우승" },
@@ -25,6 +27,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000125936",
+			ytName: "tvN Joy",
+			ytLink: "https://www.youtube.com/playlist?list=PLgbB1gJhmG7Dr_l7TQYbCVbvc8mdBz1Zf",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "이상민", result: "우승" },
@@ -39,8 +43,10 @@ const programData = {
 			year: "2014",
 			sortYear: "2014-10",
 			broadcaster: "tvN",
-			ottName: "YOUTUBE",
-			ottLink: "https://youtube.com/playlist?list=PLvDaoEdHc684jhiWCqR2vtmYJZVzs0Oje&si=GL7aKQ90P_Wrsp0M",
+			ottName: "",
+			ottLink: "",
+			ytName: "디글 클래식",
+			ytLink: "https://youtube.com/playlist?list=PLvDaoEdHc684jhiWCqR2vtmYJZVzs0Oje&si=GL7aKQ90P_Wrsp0M",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "장동민", result: "우승" },
@@ -57,6 +63,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000170199",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "장동민", result: "우승" },
@@ -73,6 +81,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000222161",
+			ytName: "",
+			ytLink: "",
 			keywords: ["두뇌"],
 			note: "3화만 보면 됨",
 			rowClass: ""
@@ -85,6 +95,8 @@ const programData = {
 			broadcaster: "유튜브 홍진호",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "두뇌"],
 			note: "",
 			rowClass: "table-warning"
@@ -97,6 +109,8 @@ const programData = {
 			broadcaster: "JTBC",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000539540",
+			ytName: "JTBC",
+			ytLink: "https://www.youtube.com/playlist?list=PLis5WuyWOdrXqtkDLGwVeqzNzkr16gdHL",
 			keywords: ["추리", "미스터리", "마피아게임", "롤플레잉", "옴니버스"],
 			players: [
 				{ name: "홍진호", result: "최다상금" },
@@ -113,6 +127,8 @@ const programData = {
 			broadcaster: "JTBC",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000539640",
+			ytName: "JTBC",
+			ytLink: "https://www.youtube.com/playlist?list=PLis5WuyWOdrXqtkDLGwVeqzNzkr16gdHL",
 			keywords: ["추리", "미스터리", "마피아게임", "롤플레잉", "옴니버스"],
 			players: [
 				{ name: "홍진호", result: "최다상금" },
@@ -129,6 +145,8 @@ const programData = {
 			broadcaster: "JTBC",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000539639",
+			ytName: "JTBC",
+			ytLink: "https://www.youtube.com/playlist?list=PLis5WuyWOdrXqtkDLGwVeqzNzkr16gdHL",
 			keywords: ["추리", "미스터리", "마피아게임", "롤플레잉", "옴니버스"],
 			players: [
 				{ name: "박지윤", result: "최다상금, 최다적중률" }
@@ -144,6 +162,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001751684",
+			ytName: "TVING",
+			ytLink: "https://www.youtube.com/playlist?list=PLGmQK4hT0kOb44PgcaLwkRNdlmMDL3t8W",
 			keywords: ["추리", "미스터리", "마피아게임", "롤플레잉", "옴니버스"],
 			players: [
 				{ name: "키", result: "최다상금" },
@@ -161,6 +181,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/81950435",
+			ytName: "",
+			ytLink: "",
 			keywords: ["추리", "미스터리", "마피아게임", "롤플레잉", "옴니버스"],
 			players: [
 				{ name: "장진", result: "최다상금, 최다적중률" }
@@ -176,6 +198,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: ["추리", "미스터리", "마피아게임", "롤플레잉", "옴니버스"],
 			note: "",
 			rowClass: "table-primary"
@@ -188,6 +212,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000160415",
+			ytName: "",
+			ytLink: "",
 			keywords: ["두뇌", "퍼즐", "퀴즈"],
 			players: [
 				{ name: "타일러", result: "최다MVP" },
@@ -204,6 +230,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000160415",
+			ytName: "",
+			ytLink: "",
 			keywords: ["두뇌", "퍼즐", "퀴즈"],
 			players: [
 				{ name: "타일러", result: "최다MVP" },
@@ -220,6 +248,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000160415",
+			ytName: "",
+			ytLink: "",
 			keywords: ["두뇌", "퍼즐", "퀴즈"],
 			note: "",
 			rowClass: ""
@@ -233,6 +263,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001773171",
+			ytName: "",
+			ytLink: "",
 			keywords: ["두뇌", "퍼즐", "퀴즈"],
 			note: "",
 			rowClass: ""
@@ -246,6 +278,8 @@ const programData = {
 			broadcaster: "JTBC",
 			ottName: "JTBC",
 			ottLink: "https://tv.jtbc.co.kr/replay/pr10010396/pm10033108",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "두뇌", "전략", "퍼즐", "방탈출"],
 			players: [
 				{ name: "오현민", result: "우승" },
@@ -262,6 +296,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000328018",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "피지컬", "정치", "사회실험", "협동", "두뇌"],
 			players: [
 				{ name: "마동 이병관", result: "우승" },
@@ -282,6 +318,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000395031",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "피지컬", "정치", "사회실험", "협동", "두뇌"],
 			players: [
 				{ name: "높동 박현석", result: "우승" },
@@ -302,6 +340,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/80209553",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "협동", "추리", "미스터리", "롤플레잉", "드라마"],
 			note: "",
 			rowClass: ""
@@ -314,6 +354,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/80209553",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "협동", "추리", "미스터리", "롤플레잉", "드라마"],
 			note: "",
 			rowClass: ""
@@ -326,6 +368,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/80209553",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "협동", "추리", "미스터리", "롤플레잉", "드라마"],
 			note: "",
 			rowClass: ""
@@ -338,6 +382,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000587159",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "퍼즐", "미스터리", "방탈출", "어드벤처", "옴니버스"],
 			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -350,6 +396,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000821660",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "퍼즐", "미스터리", "방탈출", "어드벤처", "옴니버스"],
 			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>, <a href="https://www.tving.com/contents/P000900239" target="_blank">감독판 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -362,6 +410,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001164763",
+			ytName: "tvN D ENT",
+			ytLink: "https://www.youtube.com/playlist?list=PLDE6EkMTyLGo",
 			keywords: ["협동", "퍼즐", "미스터리", "방탈출", "어드벤처", "옴니버스"],
 			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>, <a href="https://www.tving.com/contents/P001254453" target="_blank">스페셜 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -374,6 +424,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001490952",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "퍼즐", "미스터리", "방탈출", "어드벤처", "옴니버스"],
 			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>, <a href="https://www.tving.com/contents/P001516207" target="_blank">스페셜 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -386,6 +438,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001772883",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "퍼즐", "미스터리", "방탈출", "어드벤처", "옴니버스"],
 			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -398,6 +452,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001793986",
+			ytName: "TVING",
+			ytLink: "https://www.youtube.com/playlist?list=PLdJ6EMPXOKjE",
 			keywords: ["협동", "퍼즐", "미스터리", "방탈출", "어드벤처", "옴니버스"],
 			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -410,6 +466,8 @@ const programData = {
 			broadcaster: "XtvN, tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P000940242",
+			ytName: "",
+			ytLink: "",
 			keywords: ["두뇌", "퍼즐", "퀴즈", "추리"],
 			note: "",
 			rowClass: ""
@@ -422,6 +480,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001433241",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "추리", "미스터리", "어드벤처", "드라마"],
 			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -434,6 +494,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001537909",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "추리", "미스터리", "어드벤처", "드라마"],
 			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>, <a href="https://www.tving.com/contents/P001563040" target="_blank">코멘터리 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -446,6 +508,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001754831",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "추리", "미스터리", "어드벤처", "드라마"],
 			note: '<a href="dtcu.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>, <a href="https://www.tving.com/contents/P001757767" target="_blank">코멘터리 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -456,8 +520,10 @@ const programData = {
 			year: "2021",
 			sortYear: "2021-04",
 			broadcaster: "유튜브 진용진",
-			ottName: "유튜브 진용진",
-			ottLink: "https://www.youtube.com/playlist?list=PLkH5IoAQDW0ZRpvuLeBbDccqzXz77AGqC",
+			ottName: "",
+			ottLink: "",
+			ytName: "진용진",
+			ytLink: "https://www.youtube.com/playlist?list=PLkH5IoAQDW0ZRpvuLeBbDccqzXz77AGqC",
 			keywords: ["서바이벌", "정치", "사회실험", "전략", "심리전"],
 			players: [
 				{ name: "이루리", result: "우승" },
@@ -472,8 +538,10 @@ const programData = {
 			year: "2021",
 			sortYear: "2021-07",
 			broadcaster: "채널 십오야",
-			ottName: "유튜브 채널 십오야",
-			ottLink: "https://www.youtube.com/playlist?list=PLr0T5CaHaPwVYthEkTB9k4lW46JVjS5LI",
+			ottName: "",
+			ottLink: "",
+			ytName: "십오야",
+			ytLink: "https://www.youtube.com/playlist?list=PLr0T5CaHaPwVYthEkTB9k4lW46JVjS5LI",
 			keywords: ["추리", "미스터리", "마피아게임", "롤플레잉"],
 			note: "",
 			rowClass: ""
@@ -486,6 +554,8 @@ const programData = {
 			broadcaster: "iHQ",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "생존", "게임", "추리", "미스터리"],
 			note: "전회차 스트리밍 불가",
 			rowClass: "table-danger"
@@ -496,8 +566,10 @@ const programData = {
 			year: "2021",
 			sortYear: "2021-10",
 			broadcaster: "유튜브 장지수",
-			ottName: "유튜브 장지수",
-			ottLink: "https://www.youtube.com/playlist?list=PLOBfcaHQ3_2X3xpGuwPRFsiqMYKpeAxE5",
+			ottName: "",
+			ottLink: "",
+			ytName: "장지수",
+			ytLink: "https://www.youtube.com/playlist?list=PLOBfcaHQ3_2X3xpGuwPRFsiqMYKpeAxE5",
 			keywords: ["서바이벌", "정치", "추리", "마피아게임", "심리전"],
 			players: [
 				{ name: "곽토리", result: "우승" },
@@ -512,8 +584,10 @@ const programData = {
 			year: "2022",
 			sortYear: "2022-12",
 			broadcaster: "유튜브 장지수",
-			ottName: "유튜브 장지수",
-			ottLink: "https://www.youtube.com/playlist?list=PLOBfcaHQ3_2X3xpGuwPRFsiqMYKpeAxE5",
+			ottName: "",
+			ottLink: "",
+			ytName: "장지수",
+			ytLink: "https://www.youtube.com/playlist?list=PLOBfcaHQ3_2X3xpGuwPRFsiqMYKpeAxE5",
 			keywords: ["서바이벌", "정치", "추리", "마피아게임", "심리전"],
 			players: [
 				{ name: "에이전트H", result: "우승" },
@@ -530,6 +604,8 @@ const programData = {
 			broadcaster: "WAVVE, MBC",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9901_C99000000075",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "이태균", result: "우승" },
@@ -546,6 +622,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9901_C99000000108",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "피지컬", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "이진형", result: "우승" },
@@ -562,6 +640,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9901_C99000000149",
+			ytName: "WAVVE",
+			ytLink: "https://www.youtube.com/playlist?list=PLZx7gIjhPM0hXj0zSwDPKn1RcKOJDh3zm",
 			keywords: ["서바이벌", "피지컬", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "장동민", result: "우승" },
@@ -578,6 +658,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9901_C99000000190",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "피지컬", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "강지후", result: "우승" },
@@ -594,6 +676,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "피지컬", "정치", "두뇌", "전략", "심리전"],
 			players: [],
 			note: "",
@@ -607,6 +691,8 @@ const programData = {
 			broadcaster: "카카오TV",
 			ottName: "WATCHA",
 			ottLink: "https://watcha.com/ko-KR/contents/share/tlYey3V",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "생존", "피지컬", "정치"],
 			players: [
 				{ name: "남자팀 윤비", result: "승리" },
@@ -625,6 +711,8 @@ const programData = {
 			broadcaster: "SBS",
 			ottName: "SBS",
 			ottLink: "https://programs.sbs.co.kr/culture/genreismafia/vods/71253",
+			ytName: "SBS etn",
+			ytLink: "https://youtube.com/playlist?list=PLC4YPtlZPGDUn9NSZnih0RYJsFOfgxsXZ&si=Bgf2MqNhRl9HwfLh",
 			keywords: ["서바이벌", "추리", "마피아게임", "심리전"],
 			players: [
 				{ name: "A 호주타잔", result: "승리" },
@@ -643,6 +731,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001616289",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "심리전"],
 			players: [
 				{ name: "김병선", result: "우승" },
@@ -660,6 +750,8 @@ const programData = {
 			broadcaster: "채널A, WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9901_C99000000089&page=1",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "전략", "심리전"],
 			players: [
 				{ name: "장명진", result: "우승" },
@@ -674,8 +766,10 @@ const programData = {
 			year: "2022",
 			sortYear: "2022-07",
 			broadcaster: "tvN D, 트라메",
-			ottName: "유튜브 트라메",
-			ottLink: "https://www.youtube.com/playlist?list=PLGyiRBJQ9X_u_cmERusbnDCS_ejs2McUM",
+			ottName: "",
+			ottLink: "",
+			ytName: "트라메",
+			ytLink: "https://www.youtube.com/playlist?list=PLGyiRBJQ9X_u_cmERusbnDCS_ejs2McUM",
 			keywords: ["서바이벌", "생존", "게임", "전략"],
 			players: [
 				{ name: "이녕", result: "우승" },
@@ -690,8 +784,10 @@ const programData = {
 			year: "2022",
 			sortYear: "2022-09",
 			broadcaster: "tvN D",
-			ottName: "유튜브 tvN D ENT",
-			ottLink: "https://www.youtube.com/playlist?list=PLTnyq-p4P5n2JQiPKNi8hIWSV3qMWTRpc",
+			ottName: "",
+			ottLink: "",
+			ytName: "tvN D ENT",
+			ytLink: "https://www.youtube.com/playlist?list=PLTnyq-p4P5n2JQiPKNi8hIWSV3qMWTRpc",
 			keywords: ["서바이벌", "정치", "협동", "두뇌"],
 			players: [
 				{ name: "정선호", result: "우승" },
@@ -708,6 +804,8 @@ const programData = {
 			broadcaster: "WATCHA",
 			ottName: "WATCHA",
 			ottLink: "https://watcha.com/ko-KR/contents/share/tR2edNe",
+			ytName: "",
+			ytLink: "",
 			keywords: ["피지컬", "협동", "추리", "미스터리", "어드벤처"],
 			note: "",
 			rowClass: ""
@@ -720,6 +818,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9901_C99000000102",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "심리전"],
 			players: [
 				{ name: "유종완", result: "우승" },
@@ -736,6 +836,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001623861",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "피지컬", "정치", "방탈출", "어드벤처"],
 			players: [
 				{ name: "맹민호", result: "우승" },
@@ -751,8 +853,10 @@ const programData = {
 			year: "2023",
 			sortYear: "2023-01",
 			broadcaster: "유튜브 피지컬갤러리",
-			ottName: "유튜브 피지컬갤러리",
-			ottLink: "https://www.youtube.com/playlist?list=PLA92lMlT0Ro_yXKFqBTbkQJVHZXFvbzUz",
+			ottName: "",
+			ottLink: "",
+			ytName: "피지컬갤러리",
+			ytLink: "https://www.youtube.com/playlist?list=PLA92lMlT0Ro_yXKFqBTbkQJVHZXFvbzUz",
 			keywords: ["서바이벌", "피지컬", "게임", "정치"],
 			players: [
 				{ name: "안지현", result: "우승" },
@@ -770,6 +874,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=F5701_F57000000001",
+			ytName: "",
+			ytLink: "",
 			keywords: ["추리", "마피아게임", "롤플레잉"],
 			note: "",
 			rowClass: ""
@@ -782,6 +888,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001691160",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "두뇌", "퍼즐", "퀴즈"],
 			note: "",
 			rowClass: ""
@@ -794,6 +902,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001696917",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "존박", result: "우승" },
@@ -811,6 +921,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/81653386",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "하석진", result: "우승" },
@@ -827,6 +939,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/81653386",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "정현규", result: "우승" },
@@ -843,6 +957,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/kr/title/81653386",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "현경렬", result: "우승" },
@@ -859,6 +975,8 @@ const programData = {
 			broadcaster: "쿠팡플레이",
 			ottName: "쿠팡플레이",
 			ottLink: "https://www.coupangplay.com/titles/2c5c8857-d6c6-40c3-9f27-eef2692d31f3",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "협동", "두뇌"],
 			players: [
 				{ name: "서울대 경도현", result: "우승" },
@@ -881,6 +999,8 @@ const programData = {
 			broadcaster: "쿠팡플레이",
 			ottName: "쿠팡플레이",
 			ottLink: "https://www.coupangplay.com/titles/2c5c8857-d6c6-40c3-9f27-eef2692d31f3",
+			ytName: "쿠팡플레이",
+			ytLink: "https://www.youtube.com/playlist?list=PLkU4dubiQqIiljq-tCzQ_uZXIg6JEPbCV",
 			keywords: ["서바이벌", "협동", "두뇌"],
 			players: [
 				{ name: "서울대 김규민", result: "우승" },
@@ -903,6 +1023,8 @@ const programData = {
 			broadcaster: "쿠팡플레이",
 			ottName: "쿠팡플레이",
 			ottLink: "https://www.coupangplay.com/titles/2c5c8857-d6c6-40c3-9f27-eef2692d31f3",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "협동", "두뇌"],
 			players: [
 				{ name: "서울대 메디컬 김민석", result: "우승" },
@@ -923,8 +1045,10 @@ const programData = {
 			year: "2023",
 			sortYear: "2023-11",
 			broadcaster: "유튜브 긱블",
-			ottName: "유튜브 긱블",
-			ottLink: "https://www.youtube.com/playlist?list=PL_12Raz22R-n3YPSf8EUIQD4QFnIxqPlo",
+			ottName: "",
+			ottLink: "",
+			ytName: "긱블",
+			ytLink: "https://www.youtube.com/playlist?list=PL_12Raz22R-n3YPSf8EUIQD4QFnIxqPlo",
 			keywords: ["서바이벌", "피지컬", "게임", "두뇌", "퍼즐"],
 			players: [
 				{ name: "성치현", result: "우승" },
@@ -941,6 +1065,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9901_C99000000124",
+			ytName: "WAVVE",
+			ytLink: "https://www.youtube.com/playlist?list=PLZx7gIjhPM0jQVhGdJk38u3vEFpGF1CQz",
 			keywords: ["서바이벌", "정치", "사회실험", "마피아게임"],
 			players: [
 				{ name: "슈가 김나정", result: "최다상금" },
@@ -960,6 +1086,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9901_C99000000192",
+			ytName: "WAVVE",
+			ytLink: "https://www.youtube.com/playlist?list=PLec4tvPMs22Y",
 			keywords: ["서바이벌", "정치", "사회실험", "마피아게임"],
 			players: [
 				{ name: "루나 박세승", result: "최다상금" },
@@ -977,6 +1105,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: [],
 			players: [],
 			note: "",
@@ -990,6 +1120,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/81731720",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "추리", "미스터리", "방탈출", "어드벤처", "옴니버스"],
 			note: "",
 			rowClass: ""
@@ -1002,6 +1134,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/81731720",
+			ytName: "",
+			ytLink: "",
 			keywords: ["협동", "추리", "미스터리", "방탈출", "어드벤처", "옴니버스"],
 			note: "",
 			rowClass: ""
@@ -1012,8 +1146,10 @@ const programData = {
 			year: "2024",
 			sortYear: "2024-06",
 			broadcaster: "판타스트릭, 스튜디오 마인드제로",
-			ottName: "유튜브 판타스트릭",
-			ottLink: "https://www.youtube.com/playlist?list=PL2DZVBFf5rb5VKFCEsmdnZhIkl69akwra",
+			ottName: "",
+			ottLink: "",
+			ytName: "판타스트릭",
+			ytLink: "https://www.youtube.com/playlist?list=PL2DZVBFf5rb5VKFCEsmdnZhIkl69akwra",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "김훈일", result: "우승" }
@@ -1029,6 +1165,8 @@ const programData = {
 			broadcaster: "판타스트릭",
 			ottName: "유튜브 판타스트릭",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			note: "",
 			rowClass: "table-warning"
@@ -1039,8 +1177,10 @@ const programData = {
 			year: "2024~",
 			sortYear: "2024-07",
 			broadcaster: "유튜브 카더정원",
-			ottName: "유튜브 카더정원",
-			ottLink: "https://www.youtube.com/playlist?list=PL8SYC1RvK4AzNaZ3uqThUCv2fgt6238Ut",
+			ottName: "",
+			ottLink: "",
+			ytName: "카더정원",
+			ytLink: "https://www.youtube.com/playlist?list=PL8SYC1RvK4AzNaZ3uqThUCv2fgt6238Ut",
 			keywords: ["게임", "전략"],
 			note: "",
 			rowClass: ""
@@ -1051,8 +1191,10 @@ const programData = {
 			year: "2024",
 			sortYear: "2024-07",
 			broadcaster: "유튜브 코다리찜",
-			ottName: "유튜브 코다리찜",
-			ottLink: "https://www.youtube.com/playlist?list=PLwN2bndMSUj5u1xTNkPF2PTr6XVuxWpJt",
+			ottName: "",
+			ottLink: "",
+			ytName: "코다리찜",
+			ytLink: "https://www.youtube.com/playlist?list=PLwN2bndMSUj5u1xTNkPF2PTr6XVuxWpJt",
 			keywords: ["추리", "미스터리", "방탈출", "어드벤처", "드라마"],
 			note: "",
 			rowClass: ""
@@ -1064,8 +1206,10 @@ const programData = {
 			year: "2024",
 			sortYear: "2024-10",
 			broadcaster: "일공일공 스튜디오, 치지직",
-			ottName: "유튜브 일공일공 스튜디오",
-			ottLink: "https://www.youtube.com/playlist?list=PL71rKDnQ2Y9q3yzPXD3SrYtPNG85_Fb18&si=JQzUA8O4dzq2brHC",
+			ottName: "",
+			ottLink: "",
+			ytName: "일공일공 스튜디오",
+			ytLink: "https://www.youtube.com/playlist?list=PL71rKDnQ2Y9q3yzPXD3SrYtPNG85_Fb18&si=JQzUA8O4dzq2brHC",
 			keywords: ["서바이벌", "두뇌"],
 			players: [
 				{ name: "당몰이", result: "우승" },
@@ -1083,12 +1227,14 @@ const programData = {
 			broadcaster: "U+모바일TV",
 			ottName: "U+모바일TV",
 			ottLink: "https://utvmobile.lguplus.co.kr/series/AM0K9",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "두뇌", "전략"],
 			players: [
 				{ name: "스타크 임재겸", result: "우승" },
 				{ name: "인혜 김경훈", result: "준우승" }
 			],
-			note: "웨이브, 왓챠에서도 시청가능",
+			note: "웨이브, 왓챠에서도 시청 가능",
 			rowClass: ""
 		},
 		/*
@@ -1098,8 +1244,10 @@ const programData = {
 			year: "2025",
 			sortYear: "2025-01",
 			broadcaster: "유튜브 명탐정챠니",
-			ottName: "유튜브 명탐정챠니",
-			ottLink: "https://www.youtube.com/playlist?list=PLmgT8NlAbL7OpWLiurW0cBmSHcgfeXfAB",
+			ottName: "",
+			ottLink: "",
+			ytName: "명탐정챠니",
+			ytLink: "https://www.youtube.com/playlist?list=PLmgT8NlAbL7OpWLiurW0cBmSHcgfeXfAB",
 			keywords: ["서바이벌", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "이BK", result: "우승" },
@@ -1115,14 +1263,16 @@ const programData = {
 			year: "2025",
 			sortYear: "2025-03",
 			broadcaster: "LG그룹",
-			ottName: "유튜브 LG그룹",
-			ottLink: "https://www.youtube.com/playlist?list=PL9Pxoayn9lmALTdbtGPJdCjDPFqopxCr8",
+			ottName: "WAVVE",
+			ottLink: "https://www.wavve.com/player/vod?programid=J3501_J35000000001",
+			ytName: "LG그룹",
+			ytLink: "https://www.youtube.com/playlist?list=PL9Pxoayn9lmALTdbtGPJdCjDPFqopxCr8",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "공대승부사", result: "우승" },
 				{ name: "쓰리장원", result: "준우승" }
 			],
-			note: "웨이브에서도 시청가능",
+			note: "",
 			rowClass: ""
 		},
 		{
@@ -1133,6 +1283,8 @@ const programData = {
 			broadcaster: "LG그룹",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: [],
 			players: [],
 			note: "",
@@ -1146,13 +1298,15 @@ const programData = {
 			broadcaster: "아무거나보틀, WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9902_C99000000048",
+			ytName: "아무거나보틀",
+			ytLink: "https://www.youtube.com/playlist?list=PL2zSy9h37heW72sfCECYi4_R4B5FrwXTs",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "세븐하이", result: "우승" },
 				{ name: "일오팔", result: "우승" },
 				{ name: "오현민", result: "우승" }
 			],
-			note: '<a href="https://www.youtube.com/playlist?list=PL2zSy9h37heW72sfCECYi4_R4B5FrwXTs" target="_blank">아무거나보틀 유튜브에서도 시청가능 <i class="xi-external-link"></i></a>',
+			note: "",
 			rowClass: ""
 		},
 		{
@@ -1163,6 +1317,8 @@ const programData = {
 			broadcaster: "E채널",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001780777",
+			ytName: "",
+			ytLink: "",
 			keywords: ["두뇌", "퍼즐", "퀴즈"],
 			note: "",
 			rowClass: ""
@@ -1173,8 +1329,10 @@ const programData = {
 			year: "2026",
 			sortYear: "2026-01",
 			broadcaster: "스튜디오 마인드제로",
-			ottName: "유튜브 스튜디오 마인드제로",
-			ottLink: "https://www.youtube.com/playlist?list=PLimMCLxaXz0Gj-2ueyEdshOaKK9mQzj_0",
+			ottName: "",
+			ottLink: "",
+			ytName: "마인드제로",
+			ytLink: "https://www.youtube.com/playlist?list=PLimMCLxaXz0Gj-2ueyEdshOaKK9mQzj_0",
 			keywords: ["서바이벌", "정치", "두뇌", "전략"],
 			players: [
 				{ name: "배채운", result: "우승" },
@@ -1192,6 +1350,8 @@ const programData = {
 			broadcaster: "KBS2",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=K02_T2025-0548",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "정치", "사회실험", "두뇌"],
 			players: [
 				{ name: "반대팀 임현서", result: "우승" },
@@ -1209,8 +1369,10 @@ const programData = {
 			year: "2026",
 			sortYear: "2026-01",
 			broadcaster: "연세대학교",
-			ottName: "유튜브 연세대학교",
-			ottLink: "https://www.youtube.com/watch?v=b6ZskQZ1Jwo&t=11s",
+			ottName: "",
+			ottLink: "",
+			ytName: "연세대학교",
+			ytLink: "https://www.youtube.com/watch?v=b6ZskQZ1Jwo&t=11s",
 			keywords: ["서바이벌", "정치", "두뇌", "전략", "심리전"],
 			players: [
 				{ name: "비전씩스 신현우", result: "우승" }
@@ -1227,6 +1389,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/82679390",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "두뇌"],
 			players: [
 				{ name: "홍진호", result: "최다상금" },
@@ -1244,6 +1408,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/82679390",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "두뇌"],
 			players: [
 				{ name: "유리사", result: "우승" },
@@ -1260,6 +1426,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001783211",
+			ytName: "tvN Joy",
+			ytLink: "https://www.youtube.com/playlist?list=PLgbB1gJhmG7AGaHDQAneAzpJSGm8d37Cj",
 			keywords: ["서바이벌", "피지컬", "정치", "협동", "두뇌"],
 			players: [
 				{ name: "호영호재 박영호", result: "우승" },
@@ -1278,6 +1446,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9901_C99000000187",
+			ytName: "WAVVE",
+			ytLink: "https://www.youtube.com/playlist?list=PLZx7gIjhPM0gGjDKSxyXBcXmKmbqB098D",
 			keywords: ["서바이벌", "정치", "추리", "마피아게임", "심리전"],
 			players: [
 				{ name: "장동민", result: "우승" },
@@ -1294,6 +1464,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: [],
 			players: [],
 			note: "",
@@ -1305,8 +1477,10 @@ const programData = {
 			year: "2026",
 			sortYear: "2026-03",
 			broadcaster: "단국대학교",
-			ottName: "유튜브 단국대학교",
-			ottLink: "https://www.youtube.com/playlist?list=PLJceTV92NxCSumiJFd2m_L4h1j51thGwj",
+			ottName: "",
+			ottLink: "",
+			ytName: "단국대학교",
+			ytLink: "https://www.youtube.com/playlist?list=PLJceTV92NxCSumiJFd2m_L4h1j51thGwj",
 			keywords: ["서바이벌", "협동", "두뇌", "전략"],
 			players: [
 				{ name: "공과대 이주성", result: "우승" },
@@ -1323,6 +1497,8 @@ const programData = {
 			broadcaster: "Disney+",
 			ottName: "Disney+",
 			ottLink: "https://www.disneyplus.com/ko-kr/browse/entity-02b192fc-8bd3-498e-ac64-65245666fc39",
+			ytName: "Disney+",
+			ytLink: "https://youtube.com/playlist?list=PLdXHdcU9G60g&si=E4KK2J3yVpu3fQMr",
 			keywords: ["추리", "미스터리", "마피아게임", "롤플레잉"],
 			note: "",
 			rowClass: ""
@@ -1335,6 +1511,8 @@ const programData = {
 			broadcaster: "Disney+",
 			ottName: "Disney+",
 			ottLink: "https://www.disneyplus.com/ko-kr/browse/entity-246585f6-2139-40a3-b7aa-f97abf656589",
+			ytName: "Disney+",
+			ytLink: "https://youtube.com/playlist?list=PLYIbmYOdDHos&si=8MQN0pAnF4tgaSM7",
 			keywords: ["서바이벌", "피지컬", "정치", "마피아게임", "심리전"],
 			note: "",
 			rowClass: ""
@@ -1347,6 +1525,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "WAVVE",
 			ottLink: "https://www.wavve.com/player/vod?programid=C9902_C99000000055",
+			ytName: "WAVVE",
+			ytLink: "https://youtube.com/playlist?list=PLECnLba5SLYE&si=8W1NexbEjI1V_RX0",
 			keywords: ["추리", "미스터리", "협동", "드라마"],
 			note: "",
 			rowClass: ""
@@ -1359,6 +1539,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: [],
 			note: "",
 			rowClass: "table-primary"
@@ -1371,6 +1553,8 @@ const programData = {
 			broadcaster: "TVING",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: [],
 			note: "",
 			rowClass: "table-primary"
@@ -1383,6 +1567,8 @@ const programData = {
 			broadcaster: "WAVVE",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: [],
 			note: "",
 			rowClass: "table-primary"
@@ -1395,6 +1581,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: [],
 			note: "",
 			rowClass: "table-primary"
@@ -1409,6 +1597,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "",
 			ottLink: "",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "게임"],
 			note: "전회차 스트리밍 불가",
 			rowClass: "table-danger"
@@ -1421,6 +1611,8 @@ const programData = {
 			broadcaster: "JTBC",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001459427",
+			ytName: "",
+			ytLink: "",
 			keywords: ["서바이벌", "게임", "정치", "심리전"],
 			note: "",
 			rowClass: ""
@@ -1433,6 +1625,8 @@ const programData = {
 			broadcaster: "SBS",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/82009029",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "추리", "미스터리"],
 			players: [
 				{ name: "장도연", result: "최다상금" }
@@ -1448,6 +1642,8 @@ const programData = {
 			broadcaster: "SBS",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/82009029",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "추리", "미스터리"],
 			players: [
 				{ name: "강기영", result: "최다상금" }
@@ -1463,6 +1659,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001316154",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "추리"],
 			players: [
 				{ name: "제시", result: "최다적중률" }
@@ -1478,6 +1676,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001483400",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "추리"],
 			players: [
 				{ name: "제시", result: "최다적중률" }
@@ -1493,6 +1693,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001574198",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "추리"],
 			players: [
 				{ name: "제시", result: "최다적중률" }
@@ -1508,6 +1710,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001767822",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "추리"],
 			note: "",
 			rowClass: ""
@@ -1520,6 +1724,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001777923",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "추리"],
 			note: "",
 			rowClass: ""
@@ -1532,6 +1738,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001790867",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "추리"],
 			note: "",
 			rowClass: ""
@@ -1544,6 +1752,8 @@ const programData = {
 			broadcaster: "NETFLIX",
 			ottName: "NETFLIX",
 			ottLink: "https://www.netflix.com/title/81436207",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "정치", "어드벤처"],
 			players: [
 				{ name: "카이", result: "우승" },
@@ -1560,6 +1770,8 @@ const programData = {
 			broadcaster: "카카오TV",
 			ottName: "",
 			ottLink: "",
+			ytName: "플레이유",
+			ytLink: "https://www.youtube.com/@playoulevelup/",
 			keywords: ["게임", "두뇌", "방탈출", "어드벤처"],
 			note: "전회차 스트리밍 불가",
 			rowClass: "table-danger"
@@ -1570,8 +1782,10 @@ const programData = {
 			year: "2023",
 			sortYear: "2023-04",
 			broadcaster: "카카오TV",
-			ottName: "유튜브 플레이유",
-			ottLink: "https://www.youtube.com/@playoulevelup/",
+			ottName: "",
+			ottLink: "",
+			ytName: "플레이유",
+			ytLink: "https://www.youtube.com/@playoulevelup/",
 			keywords: ["게임", "두뇌", "방탈출", "어드벤처"],
 			note: '전회차 스트리밍 불가, <a href="https://page.kakao.com/content/61505852/" target="_blank">카카오페이지 <i class="xi-external-link"></i></a>',
 			rowClass: "table-danger"
@@ -1584,6 +1798,8 @@ const programData = {
 			broadcaster: "Disney+",
 			ottName: "Disney+",
 			ottLink: "https://www.disneyplus.com/ko-kr/browse/entity-3ca490d9-ea73-4f61-b341-2de199692040?season=647bf11a-8cfd-4647-96b3-c1847f61b51a",
+			ytName: "Disney+",
+			ytLink: "https://youtube.com/playlist?list=PLA9FEbcHdUCaBpFLN4IEV6_eoPFQ6Qb8y&si=u1BuW13VuP-XorLe",
 			keywords: ["생존", "게임", "협동", "어드벤처"],
 			note: '<a href="the_zone.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -1596,6 +1812,8 @@ const programData = {
 			broadcaster: "Disney+",
 			ottName: "Disney+",
 			ottLink: "https://www.disneyplus.com/ko-kr/browse/entity-3ca490d9-ea73-4f61-b341-2de199692040?season=ef8fa848-a896-4f5d-8fd4-80355bd177e7",
+			ytName: "Disney+",
+			ytLink: "https://youtube.com/playlist?list=PLA9FEbcHdUCZ-QP_x60aQI9aj9DnnyAnt&si=Pqg_deOhqUe2il0n",
 			keywords: ["생존", "게임", "협동", "어드벤처"],
 			note: '<a href="the_zone.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -1608,6 +1826,8 @@ const programData = {
 			broadcaster: "Disney+",
 			ottName: "Disney+",
 			ottLink: "https://www.disneyplus.com/ko-kr/browse/entity-3ca490d9-ea73-4f61-b341-2de199692040?season=8f9a763b-7a9e-4228-8b2f-3b8476be7f97",
+			ytName: "Disney+",
+			ytLink: "https://youtube.com/playlist?list=PLA9FEbcHdUCY6Oae9hdmBq9B5_7NhXAOg&si=ZJddzW4A0mCE8S0i",
 			keywords: ["생존", "게임", "협동", "어드벤처"],
 			note: '<a href="the_zone.html" target="_blank">회차별 정리 <i class="xi-external-link"></i></a>',
 			rowClass: ""
@@ -1620,6 +1840,8 @@ const programData = {
 			broadcaster: "tvN",
 			ottName: "TVING",
 			ottLink: "https://www.tving.com/contents/P001752153",
+			ytName: "",
+			ytLink: "",
 			keywords: ["게임", "추리", "미스터리"],
 			players: [
 				{ name: "오나라", result: "최다우승" },
@@ -1637,6 +1859,8 @@ const programData = {
 			broadcaster: "ENA",
 			ottName: "Disney+",
 			ottLink: "",
+			ytName: "Disney+",
+			ytLink: "https://youtube.com/playlist?list=PLM3U2qnZSakI&si=KfsN6_OwGBojKOps",
 			keywords: [],
 			note: "",
 			rowClass: "table-primary"
@@ -1765,7 +1989,7 @@ function renderTable(containerId, list) {
 	}
 
 	if (filteredList.length === 0) {
-		$tbody.append('<tr><td colspan="6" class="center text-muted py-4">해당 키워드의 프로그램이 없습니다.</td></tr>');
+		$tbody.append('<tr><td colspan="7" class="center text-muted py-4">해당 키워드의 프로그램이 없습니다.</td></tr>');
 		return;
 	}
 
@@ -1788,6 +2012,12 @@ function renderTable(containerId, list) {
 			ottHtml = `<a href="${item.ottLink}" target="_blank">${item.ottName} <i class="xi-external-link"></i></a>`;
 		}
 
+		// 유튜브 링크 (OTT와 별도 컬럼)
+		let ytHtml = ' ';
+		if (item.ytLink) {
+			ytHtml = `<a href="${item.ytLink}" target="_blank">${item.ytName || '유튜브'} <i class="xi-external-link"></i></a>`;
+		}
+
 		let keywordsHtml = ' ';
 		if (item.keywords && item.keywords.length > 0) {
 			keywordsHtml = item.keywords.map(kw => 
@@ -1801,6 +2031,7 @@ function renderTable(containerId, list) {
 				<td data-label="방영년도">${item.year}</td>
 				<td data-label="방송사">${item.broadcaster}</td>
 				<td data-label="스트리밍" class="center link">${ottHtml}</td>
+				<td data-label="유튜브" class="center link">${ytHtml}</td>
 				<td data-label="키워드" class="keyword">${keywordsHtml}</td>
 				<td data-label="비고">${item.note || ' '}</td>
 			</tr>
