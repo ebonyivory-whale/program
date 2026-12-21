@@ -502,6 +502,19 @@ const dtcuData = [
 		keywords: ["환영맨션", "판도라", "문연구", "8번 출구"],
 		note: "대장: 고경표 / 환영맨션 8번 출구식 순찰 후 문연구의 엘피스로 판도라 서버 삭제"
 	},
+	{
+		program: "대탈출",
+		season: "도시괴담",
+		year: "2026",
+		otts: ["TVING", "YOUTUBE"],
+		epNum: "5~6",
+		epTitle: "학교 괴담",
+		isSuccess: true,
+		worldview: "귀신 세계관",
+		members: ["김종민", "김동현", "신동", "유병재", "고경표", "승관"],
+		keywords: ["월명고등학교", "괴사모", "거울 의식", "천마도령"],
+		note: "대장: 유병재 / 폐교 월명고에서 학생들과 괴사모 회원들의 실종 원인 추적"
+	},
 
 	// ------------------------------------------
 	// 여고추리반 시리즈 (2021 ~ 2024)
@@ -692,7 +705,9 @@ function renderTable(containerId, list) {
 		const epCombinedHtml = `<strong>EP.${item.epNum}</strong> ${item.epTitle}`;
 
 		// 4) 성공 / 실패 텍스트 컬러
-		const successText = item.isSuccess
+		const successText = item.isSuccess === null
+			? '<span class="text-muted">확인 중</span>'
+			: item.isSuccess
 			? '<span class="text-success">성공</span>'
 			: '<span class="text-danger">실패</span>';
 

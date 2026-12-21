@@ -1546,18 +1546,18 @@ const programData = {
 			rowClass: "table-primary"
 		},
 		{
-			name: "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만?",
+			name: "카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만? (카우몰)",
 			link: "",
-			year: "2026 예정",
+			year: "2026",
 			sortYear: "2026-12",
 			broadcaster: "ENA",
 			ottName: "Disney+",
-			ottLink: "",
+			ottLink: "https://www.disneyplus.com/ko-kr/browse/entity-5e485a68-9614-4897-bb6c-329bbb0c290b",
 			ytName: "Disney+",
 			ytLink: "https://youtube.com/playlist?list=PLM3U2qnZSakI",
-			keywords: [],
+			keywords: ["게임"],
 			note: "",
-			rowClass: "table-primary"
+			rowClass: ""
 		},
 		{
 			name: "배신자들 게임",
@@ -1865,7 +1865,7 @@ const programData = {
 			note: "",
 			rowClass: ""
 		}
-    ]
+	]
 };
 
 // 1. 정렬 상태 관리 객체 ('asc' -> 'desc' -> 'default')
