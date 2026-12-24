@@ -1556,7 +1556,7 @@ const programData = {
 			ytName: "Disney+",
 			ytLink: "https://youtube.com/playlist?list=PLM3U2qnZSakI",
 			keywords: ["게임"],
-			note: "",
+			note: "1회 지방사람들 모임(허성태·에스쿱스·원이·오너) / 2회 MZ 모임(최예나·이영지·가비·조나단)",
 			rowClass: ""
 		},
 		{
