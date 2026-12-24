@@ -1555,8 +1555,8 @@ const programData = {
 			ottLink: "https://www.disneyplus.com/ko-kr/browse/entity-5e485a68-9614-4897-bb6c-329bbb0c290b",
 			ytName: "Disney+",
 			ytLink: "https://youtube.com/playlist?list=PLM3U2qnZSakI",
-			keywords: ["게임"],
-			note: "1회 지방사람들 모임(허성태·에스쿱스·원이·오너) / 2회 MZ 모임(최예나·이영지·가비·조나단)",
+			keywords: ["게임", "전략"],
+			note: "",
 			rowClass: ""
 		},
 		{
