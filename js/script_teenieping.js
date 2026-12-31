@@ -255,7 +255,7 @@ const teenieEpisodeSeeds = {
 		{ title: '티키핑, 타카핑의 이상한 날', date: '2026.12.09', yt: '', note: '멜로디 열차를 타고 하트로즈에 도착한 티키핑, 타카핑 · 하모니 마을 사람들이 박자를 잃기 시작함', teenies: ['티키핑', '타카핑'], princess: ['브릴란테'] },
 		{ title: '낭낭핑과 아서핑은 매일이 뮤지컬', date: '2026.12.16', yt: '', note: '낭낭핑과 아서핑의 뮤지컬 · 프린세스 폴리포니 첫 변신', teenies: ['낭낭핑', '아서핑'], princess: ['폴리포니'] },
 		{ title: '', date: '2026.12.23', yt: '', note: '꽃집 홍보 공연, 하츄핑을 구해준 소녀와 무대 연출가 팡팡핑 등장 (제목 확인 중)', teenies: ['팡팡핑'], princess: [] },
-		{ title: '', date: '2026.12.30', yt: '', note: '', teenies: [], princess: [] },
+		{ title: '', date: '2026.12.30', yt: '', note: '코디핑 등장, 핑레이브 본격 합류 (제목 확인 중)', teenies: ['코디핑', '마린핑', '비타핑', '포포핑', '불꽃핑', '까밍핑'], princess: [] },
 		{ title: '', date: '2027.01.06', yt: '', note: '', teenies: [], princess: [] },
 		{ title: '', date: '2027.01.13', yt: '', note: '', teenies: [], princess: [] },
 		{ title: '', date: '2027.01.20', yt: '', note: '', teenies: [], princess: [] },
