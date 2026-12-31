@@ -521,12 +521,12 @@ const dtcuData = [
 		year: "2026",
 		otts: ["TVING", "YOUTUBE"],
 		epNum: "7~8",
-		epTitle: "저택 괴담",
-		isSuccess: null,
+		epTitle: "유령 저택 괴담",
+		isSuccess: true,
 		worldview: "독립",
-		members: ["김종민", "김동현", "신동", "유병재", "고경표", "승관"],
-		keywords: ["저택", "보이지 않는 존재"],
-		note: "대장: 신동 / 어둡고 오래된 저택에서 보이지 않는 존재의 기척 (기사 표기 '저택 도시괴담', 세계관 확인 중)"
+		members: ["김종민", "김동현", "신동", "유병재", "승관"],
+		keywords: ["유령 저택", "루돌프", "한백록", "인간진화연구소"],
+		note: "대장: 신동 / 유령 저택의 존재 루돌프의 실체는 연쇄살인마 한백록, 고경표 불참 · 인간진화연구소 복선"
 	},
 	{
 		program: "대탈출",
@@ -534,12 +534,12 @@ const dtcuData = [
 		year: "2026",
 		otts: ["TVING", "YOUTUBE"],
 		epNum: "9~10",
-		epTitle: "바이러스 괴담",
-		isSuccess: null,
-		worldview: "독립",
+		epTitle: "폐쇄구역 괴담",
+		isSuccess: true,
+		worldview: ["좀비 세계관", "SSA 세계관"],
 		members: ["김종민", "김동현", "신동", "유병재", "고경표", "승관"],
-		keywords: ["바이러스 통제구역", "쉘터", "솔라 바이러스"],
-		note: "바이러스 통제구역과 쉘터, 솔라 바이러스 (시즌 최종회, 대장·탈출 결과·세계관 확인 중)"
+		keywords: ["폐쇄구역", "오아시스 쉘터", "솔라 바이러스", "인간진화연구소"],
+		note: "대장: 신동 / 폐쇄구역 오아시스 쉘터, 솔라 바이러스 배후는 인간진화연구소(N.E.S.T) · 면역자 K와 전원 탈출 (시즌 최종회)"
 	},
 
 	// ------------------------------------------
@@ -610,22 +610,28 @@ function renderMemberBadge(name) {
 	</span>`;
 }
 
+// 세계관은 문자열 또는 배열(복수 세계관) 모두 허용
+const toWorldviewArray = (worldview) => Array.isArray(worldview) ? worldview : (worldview ? [worldview] : []);
+
 // 세계관 전용 뱃지 (클릭 시 필터 기능 유지 + 링크 존재 시 아이콘 추가)
 function renderWorldviewBadge(worldview) {
-	if (!worldview) return '-';
-	const color = worldviewColorMap[worldview] || 'dark';
-	const badgeHtml = `<span class="badge bg-${color} text-white keyword-tag" data-keyword-type="worldview" data-keyword="${worldview}" style="cursor:pointer;">
-		${worldview}
-	</span>`;
+	const worldviews = toWorldviewArray(worldview);
+	if (worldviews.length === 0) return '-';
+	return worldviews.map(wv => {
+		const color = worldviewColorMap[wv] || 'dark';
+		const badgeHtml = `<span class="badge bg-${color} text-white keyword-tag me-1 mb-1" data-keyword-type="worldview" data-keyword="${wv}" style="cursor:pointer;">
+			${wv}
+		</span>`;
 
-	// worldviewLinkMap에 유튜브 URL이 존재하면 옆에 <a> 태그 아이콘 추가
-	const link = worldviewLinkMap[worldview];
-	if (link) {
-		const iconLinkHtml = ` <a href="${link}" target="_blank" class="ms-1 align-middle text-secondary" title="${worldview} 재생목록 바로가기"><i class="xi-external-link"></i></a>`;
-		return badgeHtml + iconLinkHtml;
-	}
+		// worldviewLinkMap에 유튜브 URL이 존재하면 옆에 <a> 태그 아이콘 추가
+		const link = worldviewLinkMap[wv];
+		if (link) {
+			const iconLinkHtml = ` <a href="${link}" target="_blank" class="ms-1 align-middle text-secondary" title="${wv} 재생목록 바로가기"><i class="xi-external-link"></i></a>`;
+			return badgeHtml + iconLinkHtml;
+		}
 
-	return badgeHtml;
+		return badgeHtml;
+	}).join('');
 }
 
 // 그 외 일반 키워드 뱃지 (필터 기능 없는 단순 정보 표시)
@@ -640,9 +646,9 @@ function renderKeywordBadge(text) {
 function renderWorldviewButtons() {
 	const counts = {};
 	dtcuData.forEach(item => {
-		if (item.worldview) {
-			counts[item.worldview] = (counts[item.worldview] || 0) + 1;
-		}
+		toWorldviewArray(item.worldview).forEach(wv => {
+			counts[wv] = (counts[wv] || 0) + 1;
+		});
 	});
 
 	// 정해진 세계관 순서(worldviewColorMap 순서)대로, 데이터에 실제 존재하는 것만 노출
@@ -701,7 +707,7 @@ function renderTable(containerId, list) {
 
 	// 세계관 필터 + 멤버 필터를 함께(AND) 적용
 	let filteredList = list.filter(item => {
-		const matchesWorldview = (currentWorldview === 'all') || (item.worldview === currentWorldview);
+		const matchesWorldview = (currentWorldview === 'all') || toWorldviewArray(item.worldview).includes(currentWorldview);
 		const matchesMember = (currentMember === 'all') || (item.members || []).includes(currentMember);
 		return matchesWorldview && matchesMember;
 	});
